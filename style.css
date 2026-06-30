@@ -130,15 +130,14 @@ span{
     color: white;
     font-size: 70px;
 }
-.bottom{
-    align-items: bottom;
-    justify-content: bottom;
-    text-align: bottom;
-}
-
 .bottom {
   margin-top: auto;
   font-size: 20px;
   text-align: center;
-
+  align-items: bottom;
+    justify-content: bottom;
+    text-align: bottom;
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: solid black;
 }
